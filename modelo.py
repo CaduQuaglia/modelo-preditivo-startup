@@ -14,8 +14,8 @@ RANDOM_STATE = 42
 np.random.seed(RANDOM_STATE)
 
 # Carregando os dados
-train = pd.read_csv('train.csv')
-test = pd.read_csv('test.csv')
+train = pd.read_csv('./modelo-preditivo-startup/train.csv')
+test = pd.read_csv('./modelo-preditivo-startup/test.csv')
 
 ID_COL = 'id'
 TARGET = 'labels'
